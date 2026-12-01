@@ -83,7 +83,8 @@
       },
       {
         "command": "codetour.addTourStep",
-        "title": "Add Step to Tour"
+        "title": "Add Step to Tour",
+        "enablement": "!commentIsEmpty"
       },
       {
         "command": "codetour.changeTourDescription",
